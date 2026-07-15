@@ -1,0 +1,134 @@
+[0.000000] (-) TimerEvent: {}
+[0.000240] (canopen_pkg2) JobQueued: {'identifier': 'canopen_pkg2', 'dependencies': OrderedDict()}
+[0.000450] (canopen_pkg2) JobStarted: {'identifier': 'canopen_pkg2'}
+[0.030147] (canopen_pkg2) JobProgress: {'identifier': 'canopen_pkg2', 'progress': 'cmake'}
+[0.075706] (canopen_pkg2) JobProgress: {'identifier': 'canopen_pkg2', 'progress': 'build'}
+[0.076308] (canopen_pkg2) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/theanh/Robot_Project/Testing/test_canopen2_ws/build/canopen_pkg2', '--', '-j15', '-l15'], 'cwd': '/home/theanh/Robot_Project/Testing/test_canopen2_ws/build/canopen_pkg2', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'theanh'), ('LC_TIME', 'vi_VN'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/theanh/ros2_ws1/install/ethercat_manager/lib:/home/theanh/ros2_ws1/install/ethercat_msgs/lib:/home/theanh/ros2_ws1/install/ethercat_generic_cia402_drive/lib:/home/theanh/ros2_ws1/install/ethercat_generic_slave/lib:/home/theanh/ros2_ws1/install/ethercat_driver/lib:/home/theanh/ros2_ws1/install/ethercat_interface/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/theanh'), ('OLDPWD', '/home/theanh'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'vi_VN'), ('SYSTEMD_EXEC_PID', '2509'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/theanh/ros2_ws1/install:/home/theanh/agv_test_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'theanh'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'theanh'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/theanh/.local/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/theanh:@/tmp/.ICE-unix/2481,unix/theanh:/tmp/.ICE-unix/2481'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'vi_VN'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/96cfa220_20dd_4607_b369_9b3ff1a796b0'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'vi_VN'), ('RMW_IMPLEMENTATION', 'rmw_fastrtps_cpp'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.WQAOS3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.95'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/theanh/ros2_ws1/install/ros2_qt1_demo:/home/theanh/ros2_ws1/install/ethercat_manager:/home/theanh/ros2_ws1/install/control_one_motor_pkg_ex:/home/theanh/ros2_ws1/install/ethercat_msgs:/home/theanh/ros2_ws1/install/ethercat_generic_cia402_drive:/home/theanh/ros2_ws1/install/ethercat_generic_slave:/home/theanh/ros2_ws1/install/ethercat_driver_ros2:/home/theanh/ros2_ws1/install/ethercat_driver:/home/theanh/ros2_ws1/install/ethercat_interface:/home/theanh/agv_test_ws/install/sllidar_ros2:/home/theanh/agv_test_ws/install/agv_test_pkg:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'vi_VN'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'vi_VN'), ('LC_IDENTIFICATION', 'vi_VN'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/theanh/Robot_Project/Testing/test_canopen2_ws/build/canopen_pkg2'), ('TURTLEBOT3_MODEL', 'waffle'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/home/theanh/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/theanh/ros2_ws1/install/ethercat_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'vi_VN'), ('LC_PAPER', 'vi_VN'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/theanh/ros2_ws1/install/ros2_qt1_demo:/home/theanh/ros2_ws1/install/ethercat_manager:/home/theanh/ros2_ws1/install/control_one_motor_pkg_ex:/home/theanh/ros2_ws1/install/ethercat_msgs:/home/theanh/ros2_ws1/install/ethercat_generic_cia402_drive:/home/theanh/ros2_ws1/install/ethercat_generic_slave:/home/theanh/ros2_ws1/install/ethercat_driver_ros2:/home/theanh/ros2_ws1/install/ethercat_driver:/home/theanh/ros2_ws1/install/ethercat_interface:/home/theanh/agv_test_ws/install/sllidar_ros2:/home/theanh/agv_test_ws/install/agv_test_pkg:/opt/ros/humble')]), 'shell': False}
+[0.099791] (-) TimerEvent: {}
+[0.200228] (-) TimerEvent: {}
+[0.300740] (-) TimerEvent: {}
+[0.400995] (-) TimerEvent: {}
+[0.501245] (-) TimerEvent: {}
+[0.601519] (-) TimerEvent: {}
+[0.683382] (canopen_pkg2) StdoutLine: {'line': b'Built target robot_control_prepare\n'}
+[0.701709] (-) TimerEvent: {}
+[0.802468] (-) TimerEvent: {}
+[0.902743] (-) TimerEvent: {}
+[1.002995] (-) TimerEvent: {}
+[1.103249] (-) TimerEvent: {}
+[1.203556] (-) TimerEvent: {}
+[1.303907] (-) TimerEvent: {}
+[1.404180] (-) TimerEvent: {}
+[1.504433] (-) TimerEvent: {}
+[1.547314] (canopen_pkg2) StdoutLine: {'line': b'joint1: writing 4 bytes to 0x1400/1: 02 02 00 80\n'}
+[1.547596] (canopen_pkg2) StdoutLine: {'line': b'joint1: writing 1 bytes to 0x1400/2: 01\n'}
+[1.547791] (canopen_pkg2) StdoutLine: {'line': b'joint1: writing 1 bytes to 0x1600/0: 00\n'}
+[1.547856] (canopen_pkg2) StdoutLine: {'line': b'joint1: writing 4 bytes to 0x1600/1: 10 00 40 60\n'}
+[1.547918] (canopen_pkg2) StdoutLine: {'line': b'joint1: writing 4 bytes to 0x1600/2: 08 00 60 60\n'}
+[1.547980] (canopen_pkg2) StdoutLine: {'line': b'joint1: writing 1 bytes to 0x1600/0: 02\n'}
+[1.548040] (canopen_pkg2) StdoutLine: {'line': b'joint1: writing 4 bytes to 0x1400/1: 02 02 00 00\n'}
+[1.548099] (canopen_pkg2) StdoutLine: {'line': b'joint1: writing 4 bytes to 0x1401/1: 02 03 00 80\n'}
+[1.548159] (canopen_pkg2) StdoutLine: {'line': b'joint1: writing 1 bytes to 0x1401/2: 01\n'}
+[1.548236] (canopen_pkg2) StdoutLine: {'line': b'joint1: writing 1 bytes to 0x1601/0: 00\n'}
+[1.548303] (canopen_pkg2) StdoutLine: {'line': b'joint1: writing 4 bytes to 0x1601/1: 20 00 7A 60\n'}
+[1.548364] (canopen_pkg2) StdoutLine: {'line': b'joint1: writing 4 bytes to 0x1601/2: 20 00 FF 60\n'}
+[1.548438] (canopen_pkg2) StdoutLine: {'line': b'joint1: writing 1 bytes to 0x1601/0: 02\n'}
+[1.548498] (canopen_pkg2) StdoutLine: {'line': b'joint1: writing 4 bytes to 0x1401/1: 02 03 00 00\n'}
+[1.548557] (canopen_pkg2) StdoutLine: {'line': b'joint1: writing 4 bytes to 0x1800/1: 82 01 00 80\n'}
+[1.548616] (canopen_pkg2) StdoutLine: {'line': b'joint1: writing 1 bytes to 0x1800/2: 01\n'}
+[1.548674] (canopen_pkg2) StdoutLine: {'line': b'joint1: writing 1 bytes to 0x1A00/0: 00\n'}
+[1.548734] (canopen_pkg2) StdoutLine: {'line': b'joint1: writing 4 bytes to 0x1A00/1: 10 00 41 60\n'}
+[1.548793] (canopen_pkg2) StdoutLine: {'line': b'joint1: writing 4 bytes to 0x1A00/2: 08 00 61 60\n'}
+[1.548851] (canopen_pkg2) StdoutLine: {'line': b'joint1: writing 1 bytes to 0x1A00/0: 02\n'}
+[1.548910] (canopen_pkg2) StdoutLine: {'line': b'joint1: writing 4 bytes to 0x1800/1: 82 01 00 00\n'}
+[1.548965] (canopen_pkg2) StdoutLine: {'line': b'joint1: writing 4 bytes to 0x1801/1: 82 02 00 80\n'}
+[1.549021] (canopen_pkg2) StdoutLine: {'line': b'joint1: writing 1 bytes to 0x1801/2: 01\n'}
+[1.549077] (canopen_pkg2) StdoutLine: {'line': b'joint1: writing 1 bytes to 0x1A01/0: 00\n'}
+[1.549129] (canopen_pkg2) StdoutLine: {'line': b'joint1: writing 4 bytes to 0x1A01/1: 20 00 64 60\n'}
+[1.549203] (canopen_pkg2) StdoutLine: {'line': b'joint1: writing 4 bytes to 0x1A01/2: 20 00 6C 60\n'}
+[1.549274] (canopen_pkg2) StdoutLine: {'line': b'joint1: writing 1 bytes to 0x1A01/0: 02\n'}
+[1.549333] (canopen_pkg2) StdoutLine: {'line': b'joint1: writing 4 bytes to 0x1801/1: 82 02 00 00\n'}
+[1.549390] (canopen_pkg2) StdoutLine: {'line': b'joint1: writing 2 bytes to 0x6040/0: 80 00\n'}
+[1.549447] (canopen_pkg2) StdoutLine: {'line': b'joint1: writing 2 bytes to 0x6040/0: 06 00\n'}
+[1.549504] (canopen_pkg2) StdoutLine: {'line': b'joint1: writing 2 bytes to 0x6040/0: 07 00\n'}
+[1.549560] (canopen_pkg2) StdoutLine: {'line': b'joint1: writing 2 bytes to 0x6040/0: 0F 01\n'}
+[1.549616] (canopen_pkg2) StdoutLine: {'line': b'joint1: writing 4 bytes to 0x6083/0: A0 86 01 00\n'}
+[1.549673] (canopen_pkg2) StdoutLine: {'line': b'joint1: writing 4 bytes to 0x6084/0: A0 86 01 00\n'}
+[1.549729] (canopen_pkg2) StdoutLine: {'line': b'joint1: writing 1 bytes to 0x6098/0: 25\n'}
+[1.549786] (canopen_pkg2) StdoutLine: {'line': b'joint1: writing 1 bytes to 0x6060/0: 03\n'}
+[1.549842] (canopen_pkg2) StdoutLine: {'line': b'joint2: writing 4 bytes to 0x1400/1: 03 02 00 80\n'}
+[1.549900] (canopen_pkg2) StdoutLine: {'line': b'joint2: writing 1 bytes to 0x1400/2: 01\n'}
+[1.549961] (canopen_pkg2) StdoutLine: {'line': b'joint2: writing 1 bytes to 0x1600/0: 00\n'}
+[1.550023] (canopen_pkg2) StdoutLine: {'line': b'joint2: writing 4 bytes to 0x1600/1: 10 00 40 60\n'}
+[1.550085] (canopen_pkg2) StdoutLine: {'line': b'joint2: writing 4 bytes to 0x1600/2: 08 00 60 60\n'}
+[1.550146] (canopen_pkg2) StdoutLine: {'line': b'joint2: writing 1 bytes to 0x1600/0: 02\n'}
+[1.550220] (canopen_pkg2) StdoutLine: {'line': b'joint2: writing 4 bytes to 0x1400/1: 03 02 00 00\n'}
+[1.550284] (canopen_pkg2) StdoutLine: {'line': b'joint2: writing 4 bytes to 0x1401/1: 03 03 00 80\n'}
+[1.550344] (canopen_pkg2) StdoutLine: {'line': b'joint2: writing 1 bytes to 0x1401/2: 01\n'}
+[1.550405] (canopen_pkg2) StdoutLine: {'line': b'joint2: writing 1 bytes to 0x1601/0: 00\n'}
+[1.550466] (canopen_pkg2) StdoutLine: {'line': b'joint2: writing 4 bytes to 0x1601/1: 20 00 7A 60\n'}
+[1.550527] (canopen_pkg2) StdoutLine: {'line': b'joint2: writing 4 bytes to 0x1601/2: 20 00 FF 60\n'}
+[1.550589] (canopen_pkg2) StdoutLine: {'line': b'joint2: writing 1 bytes to 0x1601/0: 02\n'}
+[1.550650] (canopen_pkg2) StdoutLine: {'line': b'joint2: writing 4 bytes to 0x1401/1: 03 03 00 00\n'}
+[1.550711] (canopen_pkg2) StdoutLine: {'line': b'joint2: writing 4 bytes to 0x1800/1: 83 01 00 80\n'}
+[1.550771] (canopen_pkg2) StdoutLine: {'line': b'joint2: writing 1 bytes to 0x1800/2: 01\n'}
+[1.550833] (canopen_pkg2) StdoutLine: {'line': b'joint2: writing 1 bytes to 0x1A00/0: 00\n'}
+[1.550894] (canopen_pkg2) StdoutLine: {'line': b'joint2: writing 4 bytes to 0x1A00/1: 10 00 41 60\n'}
+[1.550965] (canopen_pkg2) StdoutLine: {'line': b'joint2: writing 4 bytes to 0x1A00/2: 08 00 61 60\n'}
+[1.551022] (canopen_pkg2) StdoutLine: {'line': b'joint2: writing 1 bytes to 0x1A00/0: 02\n'}
+[1.551081] (canopen_pkg2) StdoutLine: {'line': b'joint2: writing 4 bytes to 0x1800/1: 83 01 00 00\n'}
+[1.551139] (canopen_pkg2) StdoutLine: {'line': b'joint2: writing 4 bytes to 0x1801/1: 83 02 00 80\n'}
+[1.551210] (canopen_pkg2) StdoutLine: {'line': b'joint2: writing 1 bytes to 0x1801/2: 01\n'}
+[1.551274] (canopen_pkg2) StdoutLine: {'line': b'joint2: writing 1 bytes to 0x1A01/0: 00\n'}
+[1.551332] (canopen_pkg2) StdoutLine: {'line': b'joint2: writing 4 bytes to 0x1A01/1: 20 00 64 60\n'}
+[1.551396] (canopen_pkg2) StdoutLine: {'line': b'joint2: writing 4 bytes to 0x1A01/2: 20 00 6C 60\n'}
+[1.551454] (canopen_pkg2) StdoutLine: {'line': b'joint2: writing 1 bytes to 0x1A01/0: 02\n'}
+[1.551511] (canopen_pkg2) StdoutLine: {'line': b'joint2: writing 4 bytes to 0x1801/1: 83 02 00 00\n'}
+[1.551569] (canopen_pkg2) StdoutLine: {'line': b'joint2: writing 2 bytes to 0x6040/0: 80 00\n'}
+[1.551626] (canopen_pkg2) StdoutLine: {'line': b'joint2: writing 2 bytes to 0x6040/0: 06 00\n'}
+[1.551683] (canopen_pkg2) StdoutLine: {'line': b'joint2: writing 2 bytes to 0x6040/0: 07 00\n'}
+[1.551741] (canopen_pkg2) StdoutLine: {'line': b'joint2: writing 2 bytes to 0x6040/0: 0F 01\n'}
+[1.551799] (canopen_pkg2) StdoutLine: {'line': b'joint2: writing 4 bytes to 0x6083/0: A0 86 01 00\n'}
+[1.551860] (canopen_pkg2) StdoutLine: {'line': b'joint2: writing 4 bytes to 0x6084/0: A0 86 01 00\n'}
+[1.551923] (canopen_pkg2) StdoutLine: {'line': b'joint2: writing 1 bytes to 0x6098/0: 25\n'}
+[1.551996] (canopen_pkg2) StdoutLine: {'line': b'joint2: writing 1 bytes to 0x6060/0: 03\n'}
+[1.604495] (-) TimerEvent: {}
+[1.704755] (-) TimerEvent: {}
+[1.744668] (canopen_pkg2) StdoutLine: {'line': b'Built target robot_control\n'}
+[1.757756] (canopen_pkg2) CommandEnded: {'returncode': 0}
+[1.759438] (canopen_pkg2) JobProgress: {'identifier': 'canopen_pkg2', 'progress': 'install'}
+[1.769065] (canopen_pkg2) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/theanh/Robot_Project/Testing/test_canopen2_ws/build/canopen_pkg2'], 'cwd': '/home/theanh/Robot_Project/Testing/test_canopen2_ws/build/canopen_pkg2', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'theanh'), ('LC_TIME', 'vi_VN'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/theanh/ros2_ws1/install/ethercat_manager/lib:/home/theanh/ros2_ws1/install/ethercat_msgs/lib:/home/theanh/ros2_ws1/install/ethercat_generic_cia402_drive/lib:/home/theanh/ros2_ws1/install/ethercat_generic_slave/lib:/home/theanh/ros2_ws1/install/ethercat_driver/lib:/home/theanh/ros2_ws1/install/ethercat_interface/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/theanh'), ('OLDPWD', '/home/theanh'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'vi_VN'), ('SYSTEMD_EXEC_PID', '2509'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/theanh/ros2_ws1/install:/home/theanh/agv_test_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'theanh'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'theanh'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/theanh/.local/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/theanh:@/tmp/.ICE-unix/2481,unix/theanh:/tmp/.ICE-unix/2481'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'vi_VN'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/96cfa220_20dd_4607_b369_9b3ff1a796b0'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'vi_VN'), ('RMW_IMPLEMENTATION', 'rmw_fastrtps_cpp'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.WQAOS3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.95'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/theanh/ros2_ws1/install/ros2_qt1_demo:/home/theanh/ros2_ws1/install/ethercat_manager:/home/theanh/ros2_ws1/install/control_one_motor_pkg_ex:/home/theanh/ros2_ws1/install/ethercat_msgs:/home/theanh/ros2_ws1/install/ethercat_generic_cia402_drive:/home/theanh/ros2_ws1/install/ethercat_generic_slave:/home/theanh/ros2_ws1/install/ethercat_driver_ros2:/home/theanh/ros2_ws1/install/ethercat_driver:/home/theanh/ros2_ws1/install/ethercat_interface:/home/theanh/agv_test_ws/install/sllidar_ros2:/home/theanh/agv_test_ws/install/agv_test_pkg:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'vi_VN'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'vi_VN'), ('LC_IDENTIFICATION', 'vi_VN'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/theanh/Robot_Project/Testing/test_canopen2_ws/build/canopen_pkg2'), ('TURTLEBOT3_MODEL', 'waffle'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/home/theanh/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/theanh/ros2_ws1/install/ethercat_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'vi_VN'), ('LC_PAPER', 'vi_VN'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/theanh/ros2_ws1/install/ros2_qt1_demo:/home/theanh/ros2_ws1/install/ethercat_manager:/home/theanh/ros2_ws1/install/control_one_motor_pkg_ex:/home/theanh/ros2_ws1/install/ethercat_msgs:/home/theanh/ros2_ws1/install/ethercat_generic_cia402_drive:/home/theanh/ros2_ws1/install/ethercat_generic_slave:/home/theanh/ros2_ws1/install/ethercat_driver_ros2:/home/theanh/ros2_ws1/install/ethercat_driver:/home/theanh/ros2_ws1/install/ethercat_interface:/home/theanh/agv_test_ws/install/sllidar_ros2:/home/theanh/agv_test_ws/install/agv_test_pkg:/opt/ros/humble')]), 'shell': False}
+[1.778418] (canopen_pkg2) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[1.804807] (-) TimerEvent: {}
+[1.847118] (canopen_pkg2) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[1.851578] (canopen_pkg2) StdoutLine: {'line': b'-- Symlinking: /home/theanh/Robot_Project/Testing/test_canopen2_ws/install/canopen_pkg2/share/canopen_pkg2/config/robot_control//cia402_slave.eds\n'}
+[1.862379] (canopen_pkg2) StdoutLine: {'line': b'-- Symlinking: /home/theanh/Robot_Project/Testing/test_canopen2_ws/install/canopen_pkg2/share/canopen_pkg2/config/robot_control//ros2_controllers.yaml\n'}
+[1.872736] (canopen_pkg2) StdoutLine: {'line': b'-- Symlinking: /home/theanh/Robot_Project/Testing/test_canopen2_ws/install/canopen_pkg2/share/canopen_pkg2/config/robot_control//bus.yml\n'}
+[1.882609] (canopen_pkg2) StdoutLine: {'line': b'-- Symlinking: /home/theanh/Robot_Project/Testing/test_canopen2_ws/install/canopen_pkg2/share/canopen_pkg2/config/robot_control//joint1.bin\n'}
+[1.892424] (canopen_pkg2) StdoutLine: {'line': b'-- Symlinking: /home/theanh/Robot_Project/Testing/test_canopen2_ws/install/canopen_pkg2/share/canopen_pkg2/config/robot_control//joint2.bin\n'}
+[1.904883] (-) TimerEvent: {}
+[1.905141] (canopen_pkg2) StdoutLine: {'line': b'-- Symlinking: /home/theanh/Robot_Project/Testing/test_canopen2_ws/install/canopen_pkg2/share/canopen_pkg2/config/robot_control//master.dcf\n'}
+[1.914995] (canopen_pkg2) StdoutLine: {'line': b'-- Symlinking: /home/theanh/Robot_Project/Testing/test_canopen2_ws/install/canopen_pkg2/share/canopen_pkg2/config/robot_control//preprocessed_bus.yml\n'}
+[1.925103] (canopen_pkg2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/theanh/Robot_Project/Testing/test_canopen2_ws/install/canopen_pkg2/share/canopen_pkg2/launch/robot_control.launch.py\n'}
+[1.925384] (canopen_pkg2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/theanh/Robot_Project/Testing/test_canopen2_ws/install/canopen_pkg2/share/canopen_pkg2/urdf/robot_controller/robot_controller.macro.xacro\n'}
+[1.925524] (canopen_pkg2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/theanh/Robot_Project/Testing/test_canopen2_ws/install/canopen_pkg2/share/canopen_pkg2/urdf/robot_controller/robot_controller.ros2_control.xacro\n'}
+[1.925672] (canopen_pkg2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/theanh/Robot_Project/Testing/test_canopen2_ws/install/canopen_pkg2/share/canopen_pkg2/urdf/robot_controller/robot_controller.urdf.xacro\n'}
+[1.925870] (canopen_pkg2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/theanh/Robot_Project/Testing/test_canopen2_ws/install/canopen_pkg2/share/ament_index/resource_index/package_run_dependencies/canopen_pkg2\n'}
+[1.926072] (canopen_pkg2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/theanh/Robot_Project/Testing/test_canopen2_ws/install/canopen_pkg2/share/ament_index/resource_index/parent_prefix_path/canopen_pkg2\n'}
+[1.926248] (canopen_pkg2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/theanh/Robot_Project/Testing/test_canopen2_ws/install/canopen_pkg2/share/canopen_pkg2/environment/ament_prefix_path.sh\n'}
+[1.926426] (canopen_pkg2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/theanh/Robot_Project/Testing/test_canopen2_ws/install/canopen_pkg2/share/canopen_pkg2/environment/ament_prefix_path.dsv\n'}
+[1.926596] (canopen_pkg2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/theanh/Robot_Project/Testing/test_canopen2_ws/install/canopen_pkg2/share/canopen_pkg2/environment/path.sh\n'}
+[1.926767] (canopen_pkg2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/theanh/Robot_Project/Testing/test_canopen2_ws/install/canopen_pkg2/share/canopen_pkg2/environment/path.dsv\n'}
+[1.926933] (canopen_pkg2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/theanh/Robot_Project/Testing/test_canopen2_ws/install/canopen_pkg2/share/canopen_pkg2/local_setup.bash\n'}
+[1.927099] (canopen_pkg2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/theanh/Robot_Project/Testing/test_canopen2_ws/install/canopen_pkg2/share/canopen_pkg2/local_setup.sh\n'}
+[1.927278] (canopen_pkg2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/theanh/Robot_Project/Testing/test_canopen2_ws/install/canopen_pkg2/share/canopen_pkg2/local_setup.zsh\n'}
+[1.927447] (canopen_pkg2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/theanh/Robot_Project/Testing/test_canopen2_ws/install/canopen_pkg2/share/canopen_pkg2/local_setup.dsv\n'}
+[1.927560] (canopen_pkg2) StdoutLine: {'line': b'-- Symlinking: /home/theanh/Robot_Project/Testing/test_canopen2_ws/install/canopen_pkg2/share/canopen_pkg2/package.dsv\n'}
+[1.938101] (canopen_pkg2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/theanh/Robot_Project/Testing/test_canopen2_ws/install/canopen_pkg2/share/ament_index/resource_index/packages/canopen_pkg2\n'}
+[1.938270] (canopen_pkg2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/theanh/Robot_Project/Testing/test_canopen2_ws/install/canopen_pkg2/share/canopen_pkg2/cmake/canopen_pkg2Config.cmake\n'}
+[1.938383] (canopen_pkg2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/theanh/Robot_Project/Testing/test_canopen2_ws/install/canopen_pkg2/share/canopen_pkg2/cmake/canopen_pkg2Config-version.cmake\n'}
+[1.938545] (canopen_pkg2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/theanh/Robot_Project/Testing/test_canopen2_ws/install/canopen_pkg2/share/canopen_pkg2/package.xml\n'}
+[1.940508] (canopen_pkg2) CommandEnded: {'returncode': 0}
+[2.004966] (-) TimerEvent: {}
+[2.019976] (canopen_pkg2) JobEnded: {'identifier': 'canopen_pkg2', 'rc': 0}
+[2.020556] (-) EventReactorShutdown: {}

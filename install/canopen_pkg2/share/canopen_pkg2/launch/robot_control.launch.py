@@ -1,0 +1,1 @@
+/home/theanh/Robot_Project/Testing/test_canopen2_ws/src/canopen_pkg2/launch/robot_control.launch.py

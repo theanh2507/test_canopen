@@ -1,0 +1,106 @@
+[0.076s] Invoking command in '/home/theanh/Robot_Project/Testing/test_canopen2_ws/build/canopen_pkg2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/theanh/Robot_Project/Testing/test_canopen2_ws/build/canopen_pkg2 -- -j15 -l15
+[0.683s] Built target robot_control_prepare
+[1.547s] joint1: writing 4 bytes to 0x1400/1: 02 02 00 80
+[1.547s] joint1: writing 1 bytes to 0x1400/2: 01
+[1.547s] joint1: writing 1 bytes to 0x1600/0: 00
+[1.547s] joint1: writing 4 bytes to 0x1600/1: 10 00 40 60
+[1.547s] joint1: writing 4 bytes to 0x1600/2: 08 00 60 60
+[1.548s] joint1: writing 1 bytes to 0x1600/0: 02
+[1.548s] joint1: writing 4 bytes to 0x1400/1: 02 02 00 00
+[1.548s] joint1: writing 4 bytes to 0x1401/1: 02 03 00 80
+[1.548s] joint1: writing 1 bytes to 0x1401/2: 01
+[1.548s] joint1: writing 1 bytes to 0x1601/0: 00
+[1.548s] joint1: writing 4 bytes to 0x1601/1: 20 00 7A 60
+[1.548s] joint1: writing 4 bytes to 0x1601/2: 20 00 FF 60
+[1.548s] joint1: writing 1 bytes to 0x1601/0: 02
+[1.548s] joint1: writing 4 bytes to 0x1401/1: 02 03 00 00
+[1.548s] joint1: writing 4 bytes to 0x1800/1: 82 01 00 80
+[1.548s] joint1: writing 1 bytes to 0x1800/2: 01
+[1.548s] joint1: writing 1 bytes to 0x1A00/0: 00
+[1.548s] joint1: writing 4 bytes to 0x1A00/1: 10 00 41 60
+[1.548s] joint1: writing 4 bytes to 0x1A00/2: 08 00 61 60
+[1.548s] joint1: writing 1 bytes to 0x1A00/0: 02
+[1.548s] joint1: writing 4 bytes to 0x1800/1: 82 01 00 00
+[1.548s] joint1: writing 4 bytes to 0x1801/1: 82 02 00 80
+[1.549s] joint1: writing 1 bytes to 0x1801/2: 01
+[1.549s] joint1: writing 1 bytes to 0x1A01/0: 00
+[1.549s] joint1: writing 4 bytes to 0x1A01/1: 20 00 64 60
+[1.549s] joint1: writing 4 bytes to 0x1A01/2: 20 00 6C 60
+[1.549s] joint1: writing 1 bytes to 0x1A01/0: 02
+[1.549s] joint1: writing 4 bytes to 0x1801/1: 82 02 00 00
+[1.549s] joint1: writing 2 bytes to 0x6040/0: 80 00
+[1.549s] joint1: writing 2 bytes to 0x6040/0: 06 00
+[1.549s] joint1: writing 2 bytes to 0x6040/0: 07 00
+[1.549s] joint1: writing 2 bytes to 0x6040/0: 0F 01
+[1.549s] joint1: writing 4 bytes to 0x6083/0: A0 86 01 00
+[1.549s] joint1: writing 4 bytes to 0x6084/0: A0 86 01 00
+[1.549s] joint1: writing 1 bytes to 0x6098/0: 25
+[1.549s] joint1: writing 1 bytes to 0x6060/0: 03
+[1.549s] joint2: writing 4 bytes to 0x1400/1: 03 02 00 80
+[1.549s] joint2: writing 1 bytes to 0x1400/2: 01
+[1.549s] joint2: writing 1 bytes to 0x1600/0: 00
+[1.550s] joint2: writing 4 bytes to 0x1600/1: 10 00 40 60
+[1.550s] joint2: writing 4 bytes to 0x1600/2: 08 00 60 60
+[1.550s] joint2: writing 1 bytes to 0x1600/0: 02
+[1.550s] joint2: writing 4 bytes to 0x1400/1: 03 02 00 00
+[1.550s] joint2: writing 4 bytes to 0x1401/1: 03 03 00 80
+[1.550s] joint2: writing 1 bytes to 0x1401/2: 01
+[1.550s] joint2: writing 1 bytes to 0x1601/0: 00
+[1.550s] joint2: writing 4 bytes to 0x1601/1: 20 00 7A 60
+[1.550s] joint2: writing 4 bytes to 0x1601/2: 20 00 FF 60
+[1.550s] joint2: writing 1 bytes to 0x1601/0: 02
+[1.550s] joint2: writing 4 bytes to 0x1401/1: 03 03 00 00
+[1.550s] joint2: writing 4 bytes to 0x1800/1: 83 01 00 80
+[1.550s] joint2: writing 1 bytes to 0x1800/2: 01
+[1.550s] joint2: writing 1 bytes to 0x1A00/0: 00
+[1.550s] joint2: writing 4 bytes to 0x1A00/1: 10 00 41 60
+[1.550s] joint2: writing 4 bytes to 0x1A00/2: 08 00 61 60
+[1.551s] joint2: writing 1 bytes to 0x1A00/0: 02
+[1.551s] joint2: writing 4 bytes to 0x1800/1: 83 01 00 00
+[1.551s] joint2: writing 4 bytes to 0x1801/1: 83 02 00 80
+[1.551s] joint2: writing 1 bytes to 0x1801/2: 01
+[1.551s] joint2: writing 1 bytes to 0x1A01/0: 00
+[1.551s] joint2: writing 4 bytes to 0x1A01/1: 20 00 64 60
+[1.551s] joint2: writing 4 bytes to 0x1A01/2: 20 00 6C 60
+[1.551s] joint2: writing 1 bytes to 0x1A01/0: 02
+[1.551s] joint2: writing 4 bytes to 0x1801/1: 83 02 00 00
+[1.551s] joint2: writing 2 bytes to 0x6040/0: 80 00
+[1.551s] joint2: writing 2 bytes to 0x6040/0: 06 00
+[1.551s] joint2: writing 2 bytes to 0x6040/0: 07 00
+[1.551s] joint2: writing 2 bytes to 0x6040/0: 0F 01
+[1.551s] joint2: writing 4 bytes to 0x6083/0: A0 86 01 00
+[1.551s] joint2: writing 4 bytes to 0x6084/0: A0 86 01 00
+[1.551s] joint2: writing 1 bytes to 0x6098/0: 25
+[1.552s] joint2: writing 1 bytes to 0x6060/0: 03
+[1.744s] Built target robot_control
+[1.757s] Invoked command in '/home/theanh/Robot_Project/Testing/test_canopen2_ws/build/canopen_pkg2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/theanh/Robot_Project/Testing/test_canopen2_ws/build/canopen_pkg2 -- -j15 -l15
+[1.769s] Invoking command in '/home/theanh/Robot_Project/Testing/test_canopen2_ws/build/canopen_pkg2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/theanh/Robot_Project/Testing/test_canopen2_ws/build/canopen_pkg2
+[1.778s] -- Install configuration: ""
+[1.847s] -- Execute custom install script
+[1.851s] -- Symlinking: /home/theanh/Robot_Project/Testing/test_canopen2_ws/install/canopen_pkg2/share/canopen_pkg2/config/robot_control//cia402_slave.eds
+[1.862s] -- Symlinking: /home/theanh/Robot_Project/Testing/test_canopen2_ws/install/canopen_pkg2/share/canopen_pkg2/config/robot_control//ros2_controllers.yaml
+[1.872s] -- Symlinking: /home/theanh/Robot_Project/Testing/test_canopen2_ws/install/canopen_pkg2/share/canopen_pkg2/config/robot_control//bus.yml
+[1.882s] -- Symlinking: /home/theanh/Robot_Project/Testing/test_canopen2_ws/install/canopen_pkg2/share/canopen_pkg2/config/robot_control//joint1.bin
+[1.892s] -- Symlinking: /home/theanh/Robot_Project/Testing/test_canopen2_ws/install/canopen_pkg2/share/canopen_pkg2/config/robot_control//joint2.bin
+[1.905s] -- Symlinking: /home/theanh/Robot_Project/Testing/test_canopen2_ws/install/canopen_pkg2/share/canopen_pkg2/config/robot_control//master.dcf
+[1.915s] -- Symlinking: /home/theanh/Robot_Project/Testing/test_canopen2_ws/install/canopen_pkg2/share/canopen_pkg2/config/robot_control//preprocessed_bus.yml
+[1.925s] -- Up-to-date symlink: /home/theanh/Robot_Project/Testing/test_canopen2_ws/install/canopen_pkg2/share/canopen_pkg2/launch/robot_control.launch.py
+[1.925s] -- Up-to-date symlink: /home/theanh/Robot_Project/Testing/test_canopen2_ws/install/canopen_pkg2/share/canopen_pkg2/urdf/robot_controller/robot_controller.macro.xacro
+[1.925s] -- Up-to-date symlink: /home/theanh/Robot_Project/Testing/test_canopen2_ws/install/canopen_pkg2/share/canopen_pkg2/urdf/robot_controller/robot_controller.ros2_control.xacro
+[1.925s] -- Up-to-date symlink: /home/theanh/Robot_Project/Testing/test_canopen2_ws/install/canopen_pkg2/share/canopen_pkg2/urdf/robot_controller/robot_controller.urdf.xacro
+[1.925s] -- Up-to-date symlink: /home/theanh/Robot_Project/Testing/test_canopen2_ws/install/canopen_pkg2/share/ament_index/resource_index/package_run_dependencies/canopen_pkg2
+[1.926s] -- Up-to-date symlink: /home/theanh/Robot_Project/Testing/test_canopen2_ws/install/canopen_pkg2/share/ament_index/resource_index/parent_prefix_path/canopen_pkg2
+[1.926s] -- Up-to-date symlink: /home/theanh/Robot_Project/Testing/test_canopen2_ws/install/canopen_pkg2/share/canopen_pkg2/environment/ament_prefix_path.sh
+[1.926s] -- Up-to-date symlink: /home/theanh/Robot_Project/Testing/test_canopen2_ws/install/canopen_pkg2/share/canopen_pkg2/environment/ament_prefix_path.dsv
+[1.926s] -- Up-to-date symlink: /home/theanh/Robot_Project/Testing/test_canopen2_ws/install/canopen_pkg2/share/canopen_pkg2/environment/path.sh
+[1.926s] -- Up-to-date symlink: /home/theanh/Robot_Project/Testing/test_canopen2_ws/install/canopen_pkg2/share/canopen_pkg2/environment/path.dsv
+[1.926s] -- Up-to-date symlink: /home/theanh/Robot_Project/Testing/test_canopen2_ws/install/canopen_pkg2/share/canopen_pkg2/local_setup.bash
+[1.927s] -- Up-to-date symlink: /home/theanh/Robot_Project/Testing/test_canopen2_ws/install/canopen_pkg2/share/canopen_pkg2/local_setup.sh
+[1.927s] -- Up-to-date symlink: /home/theanh/Robot_Project/Testing/test_canopen2_ws/install/canopen_pkg2/share/canopen_pkg2/local_setup.zsh
+[1.927s] -- Up-to-date symlink: /home/theanh/Robot_Project/Testing/test_canopen2_ws/install/canopen_pkg2/share/canopen_pkg2/local_setup.dsv
+[1.927s] -- Symlinking: /home/theanh/Robot_Project/Testing/test_canopen2_ws/install/canopen_pkg2/share/canopen_pkg2/package.dsv
+[1.938s] -- Up-to-date symlink: /home/theanh/Robot_Project/Testing/test_canopen2_ws/install/canopen_pkg2/share/ament_index/resource_index/packages/canopen_pkg2
+[1.938s] -- Up-to-date symlink: /home/theanh/Robot_Project/Testing/test_canopen2_ws/install/canopen_pkg2/share/canopen_pkg2/cmake/canopen_pkg2Config.cmake
+[1.938s] -- Up-to-date symlink: /home/theanh/Robot_Project/Testing/test_canopen2_ws/install/canopen_pkg2/share/canopen_pkg2/cmake/canopen_pkg2Config-version.cmake
+[1.938s] -- Up-to-date symlink: /home/theanh/Robot_Project/Testing/test_canopen2_ws/install/canopen_pkg2/share/canopen_pkg2/package.xml
+[1.940s] Invoked command in '/home/theanh/Robot_Project/Testing/test_canopen2_ws/build/canopen_pkg2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/theanh/Robot_Project/Testing/test_canopen2_ws/build/canopen_pkg2
